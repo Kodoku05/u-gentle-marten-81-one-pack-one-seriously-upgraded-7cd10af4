@@ -16,6 +16,6 @@ Anti-soggy: noodles 1 min shy (they finish in broth); greens last 20s only; eat 
 if (Array.from(recipe).length > 1000 || recipe.length === 0) {
   throw new Error('Recipe must contain 1–1000 characters.');
 }
-const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
-mkdirSync(outputDir, { recursive: true });
-writeFileSync(join(outputDir, 'entry.txt'), recipe, 'utf8');
+const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+mkdirSync(outDir, { recursive: true });
+writeFileSync(join(outDir, 'entry.txt'), recipe, 'utf8');
