@@ -1,3 +1,4 @@
+// Smoky tomato-miso noodles from a single instant pack.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
